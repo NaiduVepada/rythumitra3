@@ -1,0 +1,22 @@
+﻿# Dependencies
+node_modules/
+__pycache__/
+.idea/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+venv/
+env/
+
+# IDE
+.vscode/
+.DS_Store
+
+# Logs
+*.log
